@@ -1,3 +1,10 @@
+## Preprocessor Conventions
+For greater compiler compatibility, use #ifndef instead of #pragma
+1. #include ""
+2. #include <>
+3. #define //CODE BLOCKS
+4. #define //PURE VALUES
+
 ## Keyword Limits
 * Do not use "using" 
 * Limit the use of "namespace"

@@ -1,7 +1,7 @@
 ## Preprocessor Conventions
 For greater compiler compatibility, use #ifndef instead of #pragma
 1. #include ""
-2. #include <>
+2. #include <> //OpenGL above C++
 3. #define //CODE BLOCKS
 4. #define //PURE VALUES
 

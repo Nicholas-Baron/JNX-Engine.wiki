@@ -7,7 +7,7 @@ For greater compiler compatibility, use #ifndef instead of #pragma
 
 ## Keyword Limits
 * Do not use "using" 
-* Limit the use of "namespace"
+* Avoid cluttering the default and std namespaces
 * Do not use "typedef"
 
 ## Memory Allocation
